@@ -1,0 +1,16 @@
+,Night sleeve,Month-end sleeve,Portfolio,SPY (same vol),EOD momentum (dropped)
+Ann. return,11.1%,2.1%,12.9%,9.3%,-3.2%
+Ann. vol,10.4%,5.3%,11.3%,11.3%,6.9%
+CAPM alpha (ann.),6.6%,1.7%,9.5%,,-3.0%
+CAPM beta,0.30,0.03,0.23,,-0.01
+Corr. with SPY,0.51,0.09,0.37,,-0.03
+Days,2707,2602,2502,2502,2709
+Excess kurtosis,6.82,36.20,14.77,12.43,14.03
+Hit rate,56.2%,44.1%,55.8%,55.0%,47.1%
+Max DD length (days),606,675,269,480,964
+Max drawdown,-19.7%,-9.1%,-15.4%,-22.3%,-42.1%
+Sharpe,1.07,0.39,1.15,0.83,-0.46
+Skew,-0.56,0.88,0.46,-0.33,0.67
+Sortino,1.35,0.28,1.46,1.00,-0.62
+alpha t-stat,2.55,1.10,2.97,,-1.34
+t-stat (NW),3.64,1.37,3.73,2.82,-1.47

@@ -1,0 +1,13 @@
+# data pulled from Alpaca is not redistributed - run scripts/fetch_project_data.py
+data/*
+!data/README.md
+# credentials
+alpaca_keys.py
+*.env
+.env
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+tests/logs/
+logs/*-dry.json
+bot/alpaca_keys.py

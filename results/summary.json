@@ -1,0 +1,330 @@
+{
+  "sample": "Jan 2016 - Dec 2026",
+  "sample_exact": "2016-01-04 to 2026-12-07",
+  "close_vs_last_bar_bp": {
+    "SPY": 0.7888,
+    "QQQ": 0.9779,
+    "IWM": 1.2214,
+    "SMH": 2.2143,
+    "TLT": 1.1563
+  },
+  "eod": {
+    "Ann. return": -0.0316,
+    "Ann. vol": 0.0688,
+    "Sharpe": -0.4585,
+    "Sortino": -0.6221,
+    "t-stat (NW)": -1.4709,
+    "Max drawdown": -0.4205,
+    "Max DD length (days)": 964.0,
+    "Skew": 0.6685,
+    "Excess kurtosis": 14.0335,
+    "Hit rate": 0.471,
+    "Days": 2709.0,
+    "CAPM alpha (ann.)": -0.0297,
+    "alpha t-stat": -1.3412,
+    "CAPM beta": -0.012,
+    "Corr. with SPY": -0.0305
+  },
+  "eod_gross_sharpe": 0.68302,
+  "eod_slope_t_2016_2023": 2.174009,
+  "eod_slope_t_2024_2026": -0.539495,
+  "eod_gross_pre2024": 1.352684,
+  "eod_gross_post2024": -1.20488,
+  "eod_net_pre2024": 0.229931,
+  "eod_net_post2024": -2.409821,
+  "letf_flow_2016_2019": 19.88262,
+  "letf_flow_2024_2026": 186.428803,
+  "split": {
+    "SPY": {
+      "Overnight": 0.85,
+      "Intraday": 0.38,
+      "Buy & hold": 0.841,
+      "Overnight ann. ret": 0.097,
+      "Intraday ann. ret": 0.051
+    },
+    "QQQ": {
+      "Overnight": 0.905,
+      "Intraday": 0.396,
+      "Buy & hold": 0.867,
+      "Overnight ann. ret": 0.125,
+      "Intraday ann. ret": 0.07
+    },
+    "IWM": {
+      "Overnight": 1.069,
+      "Intraday": -0.172,
+      "Buy & hold": 0.535,
+      "Overnight ann. ret": 0.151,
+      "Intraday ann. ret": -0.031
+    },
+    "DIA": {
+      "Overnight": 0.839,
+      "Intraday": 0.302,
+      "Buy & hold": 0.777,
+      "Overnight ann. ret": 0.095,
+      "Intraday ann. ret": 0.038
+    },
+    "SMH": {
+      "Overnight": 1.269,
+      "Intraday": 0.165,
+      "Buy & hold": 0.947,
+      "Overnight ann. ret": 0.278,
+      "Intraday ann. ret": 0.042
+    },
+    "SOXX": {
+      "Overnight": 1.145,
+      "Intraday": 0.211,
+      "Buy & hold": 0.878,
+      "Overnight ann. ret": 0.252,
+      "Intraday ann. ret": 0.056
+    },
+    "XLK": {
+      "Overnight": 0.78,
+      "Intraday": 0.526,
+      "Buy & hold": 0.9,
+      "Overnight ann. ret": 0.126,
+      "Intraday ann. ret": 0.1
+    },
+    "XLF": {
+      "Overnight": 0.485,
+      "Intraday": 0.319,
+      "Buy & hold": 0.567,
+      "Overnight ann. ret": 0.076,
+      "Intraday ann. ret": 0.05
+    },
+    "XLE": {
+      "Overnight": 0.848,
+      "Intraday": -0.055,
+      "Buy & hold": 0.509,
+      "Overnight ann. ret": 0.159,
+      "Intraday ann. ret": -0.012
+    },
+    "TLT": {
+      "Overnight": -0.21,
+      "Intraday": 0.24,
+      "Buy & hold": 0.011,
+      "Overnight ann. ret": -0.023,
+      "Intraday ann. ret": 0.024
+    },
+    "IEF": {
+      "Overnight": 0.152,
+      "Intraday": 0.09,
+      "Buy & hold": 0.175,
+      "Overnight ann. ret": 0.008,
+      "Intraday ann. ret": 0.004
+    },
+    "GLD": {
+      "Overnight": 1.088,
+      "Intraday": -0.146,
+      "Buy & hold": 0.748,
+      "Overnight ann. ret": 0.139,
+      "Intraday ann. ret": -0.015
+    }
+  },
+  "overnight_share_of_return": {
+    "SPY": 0.6584,
+    "QQQ": 0.6423,
+    "IWM": 1.2513,
+    "SMH": 0.8671
+  },
+  "night": {
+    "Ann. return": 0.1114,
+    "Ann. vol": 0.1044,
+    "Sharpe": 1.0677,
+    "Sortino": 1.3458,
+    "t-stat (NW)": 3.6369,
+    "Max drawdown": -0.197,
+    "Max DD length (days)": 606.0,
+    "Skew": -0.5615,
+    "Excess kurtosis": 6.8176,
+    "Hit rate": 0.5622,
+    "Days": 2707.0,
+    "CAPM alpha (ann.)": 0.0659,
+    "alpha t-stat": 2.5518,
+    "CAPM beta": 0.3029,
+    "Corr. with SPY": 0.5076
+  },
+  "night_gross_sharpe": 1.305074,
+  "night_avg_gross": 0.983773,
+  "night_by_year": {
+    "2016": -0.1192,
+    "2017": 3.2469,
+    "2018": 0.9159,
+    "2019": 1.6026,
+    "2020": 1.0788,
+    "2021": 1.8485,
+    "2022": -1.3843,
+    "2023": 0.9274,
+    "2024": 1.9216,
+    "2025": 1.3681,
+    "2026": 0.7381
+  },
+  "bh_same_vol": {
+    "Ann. return": 0.0935,
+    "Ann. vol": 0.1044,
+    "Sharpe": 0.8963,
+    "Sortino": 1.1466,
+    "t-stat (NW)": 3.24,
+    "Max drawdown": -0.1664,
+    "Max DD length (days)": 389.0,
+    "Skew": -0.2748,
+    "Excess kurtosis": 8.1573,
+    "Hit rate": 0.553,
+    "Days": 2707.0,
+    "CAPM alpha (ann.)": 0.0082,
+    "alpha t-stat": 0.8653,
+    "CAPM beta": 0.5675,
+    "Corr. with SPY": 0.9509
+  },
+  "beta_to_spy_overnight": 0.729384,
+  "mech_d1_d3_bp": 8.593907,
+  "mech_d8_d10_bp": 3.651826,
+  "mech_t_diff": 1.82427,
+  "mech_by_vol_bp": {
+    "Low vol": 3.796,
+    "Mid vol": 10.4069,
+    "High vol": 5.5122
+  },
+  "monthend": {
+    "Ann. return": 0.0206,
+    "Ann. vol": 0.0525,
+    "Sharpe": 0.3929,
+    "Sortino": 0.2821,
+    "t-stat (NW)": 1.3714,
+    "Max drawdown": -0.0911,
+    "Max DD length (days)": 675.0,
+    "Skew": 0.8794,
+    "Excess kurtosis": 36.202,
+    "Hit rate": 0.4412,
+    "Days": 2602.0,
+    "CAPM alpha (ann.)": 0.0168,
+    "alpha t-stat": 1.0985,
+    "CAPM beta": 0.0262,
+    "Corr. with SPY": 0.0881
+  },
+  "corr_night_me": 0.047055,
+  "corr_night_eod": 0.027043,
+  "port": {
+    "Ann. return": 0.129,
+    "Ann. vol": 0.1126,
+    "Sharpe": 1.1458,
+    "Sortino": 1.4592,
+    "t-stat (NW)": 3.7349,
+    "Max drawdown": -0.1535,
+    "Max DD length (days)": 269.0,
+    "Skew": 0.4587,
+    "Excess kurtosis": 14.7679,
+    "Hit rate": 0.5584,
+    "Days": 2502.0,
+    "CAPM alpha (ann.)": 0.0951,
+    "alpha t-stat": 2.9706,
+    "CAPM beta": 0.2293,
+    "Corr. with SPY": 0.3651
+  },
+  "port_weights": {
+    "Night": 0.3218,
+    "Month-end": 0.6782
+  },
+  "spy_same_vol": {
+    "Ann. return": 0.0929,
+    "Ann. vol": 0.1126,
+    "Sharpe": 0.8251,
+    "Sortino": 1.0018,
+    "t-stat (NW)": 2.8248,
+    "Max drawdown": -0.2234,
+    "Max DD length (days)": 480.0,
+    "Skew": -0.3323,
+    "Excess kurtosis": 12.4348,
+    "Hit rate": 0.5501,
+    "Days": 2502.0
+  },
+  "robustness": {
+    "Pre-registered (4 ETFs, 10% vol)": 1.0677,
+    "First half 2016-2020": 1.2641,
+    "Second half 2021-2026": 0.9212,
+    "Ex-2020": 1.0671,
+    "SPY only": 0.8261,
+    "QQQ only": 0.8859,
+    "IWM only": 0.8781,
+    "SMH only": 1.3001,
+    "+ DIA, XLK, XLF, XLE": 0.956,
+    "Costs x3 (1.5 bp per auction)": 0.5927,
+    "Night minus day (market-neutral)": 0.4168
+  },
+  "cost_sensitivity": {
+    "0.0": 1.3051,
+    "0.5": 1.0677,
+    "1.0": 0.8302,
+    "2.0": 0.3551,
+    "3.0": -0.12,
+    "4.0": -0.5949
+  },
+  "capacity": {
+    "AUM": [
+      1000000.0,
+      10000000.0,
+      50000000.0,
+      100000000.0,
+      250000000.0,
+      500000000.0,
+      1000000000.0,
+      2500000000.0,
+      5000000000.0
+    ],
+    "Net Sharpe": [
+      0.6134,
+      -0.3674,
+      -2.1214,
+      -3.406,
+      -5.837,
+      -8.3303,
+      -11.3366,
+      -15.5892,
+      -18.4125
+    ],
+    "Ann. $ P&L": [
+      64039.3588,
+      -384408.1414,
+      -11184807.8843,
+      -36251157.5671,
+      -159484924.7604,
+      -474170204.9914,
+      -1387313305.1657,
+      -5645733766.7085,
+      -16199333702.9623
+    ],
+    "Impact (bp/day)": [
+      0.9742,
+      3.0806,
+      6.8884,
+      9.7417,
+      15.403,
+      21.7831,
+      30.806,
+      48.7085,
+      68.8842
+    ],
+    "Share of opening auction (max ETF, 2024+)": [
+      0.0049,
+      0.0488,
+      0.244,
+      0.4879,
+      1.2198,
+      2.4395,
+      4.879,
+      12.1976,
+      24.3952
+    ]
+  },
+  "mt": {
+    "n_tests": 160,
+    "bonferroni_t": 3.604711,
+    "night_t": 3.636921,
+    "night_bonf": true,
+    "night_by": true,
+    "eod_t": -1.47093,
+    "me_t": 1.371409,
+    "n_bonf": 44,
+    "n_by": 60,
+    "n_t3": 5
+  }
+}
