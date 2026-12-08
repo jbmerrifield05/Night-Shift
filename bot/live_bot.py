@@ -82,7 +82,7 @@ def wait_until(hh, mm, skip=False):
 
 def load_keys():
     """Env vars, else bot/alpaca_keys.py, else ask (input is visible so pasting is easy to check)."""
-    k, s = os.environ.get("ALPACA_API_KEY"), os.environ.get("ALPACA_SECRET_KEY")
+    k, s = (os.environ.get("ALPACA_API_KEY") or "").strip(), (os.environ.get("ALPACA_SECRET_KEY") or "").strip()
     if k and s:
         return k.strip(), s.strip()
     kf = Path(__file__).with_name("alpaca_keys.py")
