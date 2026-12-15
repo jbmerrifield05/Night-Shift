@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-15",
+  "mode": "open",
+  "dry_run": false,
+  "orders": [
+    {
+      "t": "09:10:00",
+      "sym": "SMH",
+      "qty": -7,
+      "tif": "opg",
+      "ok": true
+    }
+  ],
+  "equity": 99958.14,
+  "hwm": 100058.77,
+  "drawdown": -0.001,
+  "kill_switch": false,
+  "target_shares": {
+    "IEF": 0,
+    "IWM": 0,
+    "QQQ": 0,
+    "SMH": 0,
+    "SPY": 0
+  }
+}
