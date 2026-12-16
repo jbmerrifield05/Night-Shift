@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-16",
+  "mode": "close",
+  "dry_run": false,
+  "orders": [
+    {
+      "t": "16:17:38",
+      "sym": "IWM",
+      "qty": 55,
+      "tif": "cls",
+      "ok": false
+    },
+    {
+      "t": "16:17:38",
+      "sym": "QQQ",
+      "qty": 12,
+      "tif": "cls",
+      "ok": false
+    },
+    {
+      "t": "16:17:38",
+      "sym": "SMH",
+      "qty": 1,
+      "tif": "cls",
+      "ok": false
+    },
+    {
+      "t": "16:17:38",
+      "sym": "SPY",
+      "qty": 18,
+      "tif": "cls",
+      "ok": false
+    }
+  ],
+  "equity": 100062.12,
+  "hwm": 100062.12,
+  "drawdown": 0.0,
+  "kill_switch": false,
+  "night_weights": {
+    "SPY": 0.1236,
+    "QQQ": 0.0743,
+    "IWM": 0.1423,
+    "SMH": 0.0328
+  },
+  "monthend": {
+    "drift": -0.013542688289324256,
+    "signal": 0.0,
+    "active": false,
+    "rank_today": 10,
+    "sd": 0.007170497204420219,
+    "h": 3.269765120879382
+  },
+  "monthend_weights": {
+    "SPY": 0.0,
+    "IEF": -0.0
+  },
+  "prices": {
+    "IEF": 91.75,
+    "IWM": 258.695,
+    "QQQ": 638.765,
+    "SMH": 431.865,
+    "SPY": 696.18
+  },
+  "target_shares": {
+    "IEF": 0,
+    "IWM": 55,
+    "QQQ": 12,
+    "SMH": 8,
+    "SPY": 18
+  }
+}
