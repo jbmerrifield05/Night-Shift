@@ -4,23 +4,23 @@
   "dry_run": false,
   "orders": [
     {
-      "t": "16:13:17",
+      "t": "19:53:21",
       "sym": "IWM",
       "qty": 52,
       "tif": "cls",
-      "ok": false
+      "ok": true
     },
     {
-      "t": "16:13:17",
+      "t": "19:53:21",
       "sym": "SPY",
       "qty": 7,
       "tif": "cls",
-      "ok": false
+      "ok": true
     }
   ],
-  "equity": 100563.2,
+  "equity": 100532.78,
   "hwm": 100563.2,
-  "drawdown": 0.0,
+  "drawdown": -0.0003,
   "kill_switch": false,
   "night_weights": {
     "SPY": 0.1218,
@@ -29,7 +29,7 @@
     "SMH": 0.0325
   },
   "monthend": {
-    "drift": 0.001168867654524286,
+    "drift": 0.001208513929720434,
     "signal": 0.0,
     "active": false,
     "rank_today": 7,
@@ -41,9 +41,9 @@
     "IEF": -0.0
   },
   "prices": {
-    "IEF": 90.72,
-    "IWM": 267.7,
-    "QQQ": 677.695,
+    "IEF": 90.705,
+    "IWM": 267.795,
+    "QQQ": 677.575,
     "SMH": 465.8,
     "SPY": 731.93
   },
